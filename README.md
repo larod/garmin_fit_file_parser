@@ -14,8 +14,8 @@ Auto-laps that belong to the same workout step are merged. Values the watch did 
 ## Command line
  
 ```bash
-python3 fit_summary.py activity.fit
-python3 fit_summary.py activity.fit 130 150   # with an HR band (low high)
+python3 garmin_fit_file_parser.py activity.fit
+python3 garmin_fit_file_parser.py activity.fit 130 150   # with an HR band (low high)
 ```
  
 The command line takes an unzipped `.fit` file.
@@ -42,7 +42,7 @@ hermes plugins enable fit-summary
  
 Restart Hermes, then ask:
  
-> Use fit_summary on /path/to/activity.fit and debrief my run.
+> Use garmin_fit_file_parser on /path/to/activity.fit and debrief my run.
  
 The tool accepts `.fit` files or a `.zip` containing one (the first is read), plus optional `hr_low` and `hr_high`.
  
